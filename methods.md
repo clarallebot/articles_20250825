@@ -1,4 +1,5 @@
 # Methods
 ## Experiment A
-## Experiment B
-Explanation of details of Experiment B. 
+## Experiment different than A
+Explanation of details of Experiment B and Experiment C. 
+
